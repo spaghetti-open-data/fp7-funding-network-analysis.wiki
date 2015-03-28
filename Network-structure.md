@@ -10,8 +10,16 @@ This graph consists of 351 small "islands", representing organizations that co-p
 *The giant component of the "stacked edges" FP7 graph*
 
 This graph has a degree distribution that, at least to visual inspection (**warning! No formal statistical goodness-of-fit test yet!!!**) looks like a *very* fat-tailed distribution. In fact, it looks like a power law with some extra-fat in the tail. This is consistent with the following two statements (no causality implied at this stage):
-1. the probability of a newcomer in the network of FP7 participants to partner up with existing organizations is proportional to its degree, i.e. organizations who have co-participated with many other organizations are more likely to get even more new partners. This dynamics is known as preferential attachment
-2. even accounting for preferential attachment, there are more highly connected hubs in the network than you would expect. So, there could be forces giving extra advantages to large, highly connected organizations.
+1. the probability of a newcomer in the network of FP7 participants to partner up with existing organizations is proportional to its degree, i.e. organizations who have co-participated with many other organizations are more likely to get even more new partners. This dynamics is known as preferential attachment.
+2. even accounting for preferential attachment, there are more highly connected hubs in the network than you would expect. So, there could be forces giving extra advantages to large, highly connected organizations. The most connected organizations are the Fraunhofer Institut in Germany (partnered with 6979 organizations); the Centre National de la Recherche Scientifique in France (partnered with 4244 organizations); and the Consiglio Nazionale delle Ricerche in Italy (partnered with 4098 organizations).
 
+![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/DegreeDistribution.jpg)
+*The degree distribution of the "stacked edges" FP7 graph, on a log-log scale*
 
-At the deep center of this component, we found a mathematical structure called a K-core of degree 159
+At the deep center of this component, we found a mathematical structure called a K-core of degree 159. This gathers 160 organizations that are connected to at least 159 other organizations each. Interestingly, they give rise to a complete subnetwork: they are all connected to every other organization in the core. These organizations are the hard core of FP7. They are widely distributed geographically (also outside the EU: for example in Norway, Israel and Turkey); but they are all large research institutes or universities, with very few companies (probably fewer than 10). We will add a complete list.
+
+![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/159Core.png)
+*The Death Star: the 160 organizations at the heart of FP7 funding*
+
+![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/CoreSelectedinGiantComponent.png)
+*The Death Star in the network*
