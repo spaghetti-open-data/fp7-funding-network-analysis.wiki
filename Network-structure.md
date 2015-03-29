@@ -12,7 +12,9 @@ This graph consists of 351 small "islands", representing organizations that co-p
 *The giant component of the "stacked edges" FP7 graph*
 
 This graph has a degree distribution that, at least to visual inspection (**warning! No formal statistical goodness-of-fit test yet!!!**) looks like a *very* fat-tailed distribution. In fact, it looks like a power law with some extra-fat in the tail. This is consistent with the following two statements (no causality implied at this stage):
+
 1. the probability of a newcomer in the network of FP7 participants to partner up with existing organizations is proportional to its degree, i.e. organizations who have co-participated with many other organizations are more likely to get even more new partners. This dynamics is known as preferential attachment.
+
 2. even accounting for preferential attachment, there are more highly connected hubs in the network than you would expect. So, there could be forces giving extra advantages to large, highly connected organizations. The most connected organizations are the Fraunhofer Institut in Germany (partnered with 6979 organizations); the Centre National de la Recherche Scientifique in France (partnered with 4244 organizations); and the Consiglio Nazionale delle Ricerche in Italy (partnered with 4098 organizations).
 
 ![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/DegreeDistribution.jpg)
