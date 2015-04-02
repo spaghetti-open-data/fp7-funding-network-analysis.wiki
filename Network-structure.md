@@ -20,7 +20,7 @@ This graph has a degree distribution that, at least to visual inspection (**warn
 ![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/DegreeDistribution.jpg)
 *The degree distribution of the "stacked edges" FP7 graph, on a log-log scale*
 
-At the deep center of this component, we found a mathematical structure called a K-core of degree 159. This gathers 160 organizations that are connected to at least 159 other organizations each. Interestingly, they give rise to a complete subnetwork: each of them is connected to every other organization in the core. These organizations are the hard core of FP7. They are widely distributed geographically (also outside the EU: for example in Norway, Israel and Turkey); but they are all large research institutes or universities, with very few companies (probably fewer than 10). We will add a complete list.
+At the deep center of this component, we found a mathematical structure called a K-core of degree 159. This gathers 160 organizations that are connected to at least 159 other organizations each. Interestingly, they give rise to a complete subnetwork: each of them is connected to every other organization in the core. These organizations are the hard core of FP7. They are widely distributed geographically (also outside the EU: for example in Norway, Israel and Turkey); but they are all large research institutes or universities, with very few companies (probably fewer than 10). [Click here] for a complete list. 
 
 ![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/159Core.png)
 *The Death Star: the 160 organizations at the heart of FP7 funding*
