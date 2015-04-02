@@ -1,5 +1,9 @@
 Below is a complete list of the 160 organisations at the core of the FP7 partnership network (the "FP7 Death Star"). They form a complete subnetwork (each of them partnered up at least one with all the others), as well as a K-core with K = 159. 
 
+They are fairly spread across countries, in the EU and outside. Greece, with 22 members, is by far the best represented country, followed by Italy (15), France (14) and the UK (10). Russia (9) is the best represented non-EU country.
+
+![Organisations in the FP7 "Death Star" by country](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/FP7_deathStar_by_country.png)
+
 1. FRAUNHOFER-GESELLSCHAFT ZUR FOERDERUNG DER ANGEWANDTEN FORSCHUNG E.V (DE) 6979 partners
 2. CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (FR) 4244 partners
 3. CONSIGLIO NAZIONALE DELLE RICERCHE (IT) 4098 partners
