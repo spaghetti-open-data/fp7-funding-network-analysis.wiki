@@ -10,8 +10,8 @@ This graph consists of 351 small "islands", representing organizations that co-p
 ![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/stackedEdgesAll.png)
 *The "stacked edges" FP7 graph. The giant component is obviously bottom left.*
 
-![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/deepCollabGiantComponent.png)
-*The giant component of the stable partnership relationships in FP7 graph*
+![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/giantComponent.png)
+*The giant component of the "stacked edges" FP7 graph*
 
 This graph has a degree distribution that, at least to visual inspection (**warning! No formal statistical goodness-of-fit test yet!!!**) looks like a *very* fat-tailed distribution. In fact, it looks like a power law with some extra-fat in the tail. This is consistent with the following two statements (no causality implied at this stage):
 
@@ -28,7 +28,12 @@ At the deep center of this component, we found a mathematical structure called a
 
 The EGEE-III project is the largest, but, by construction, all projects give rise to cliques in this network. This can be misleading, suggesting highly cohesive structures that are, really, only the reflex of several partners doing one project together. To get around the problem, we dropped edges encoding co-partnerships around one single project. The remaining graph shows relationships of stable partnerships: each edge now links two organisations that have collaborated with each other on at least two projects in the course of FP7. This graph has the name number of nodes as the unreduced one (over 31,000), but far fewer edges: about 98,000. Most organisations – over 22,000 – turn out to have degree 0: that is, they have not partnered up with any other organisation more than once in the course of FP7. About 200 organisations with at least one stable partnership are to be found in small connected components with 2 to 7 nodes each. Many are 4- and 5-cliques, which seems to indicate consortia that applied successfully to more than one call while not engaging with the broader FP7 scene. Finally, the stable partnerships graph has its own giant component, that includes about 9,000 organisations connected by about 96,000 edges. 
 
-These organizations are the hard core of FP7. They are widely distributed geographically (also outside the EU: for example in Norway, Israel and Turkey); but they are all large research institutes or universities, with very few companies (probably fewer than 10). [Click here](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/wiki/The-FP7-Death-Star) for a complete list. 
+![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/deepCollabGiantComponent.png)
+*The giant component of the stable partnerships relationships in FP7 graph. Nodes are color-coded for number of stable relationships: redder nodes indicate a higher number of stable partners.*
+
+The highest-connected organisations in the stable partnerships graph are the same as in the more general FP7 partnerships graphs. Fraunhofer tops the bill with 1936 stable partnerships, followed by Centre National de la Rechérche Sciéntifique (1,471), Consiglio Nazionale delle Ricerche (1,246) and Commissariat à l'Energie Atomique et aux Energies Alternatives (1,121). No other organisation in FP7 has more than 1,000 stable partners.
+
+It is worthy of note that the stable partnerships graph has 1,836 nodes with degree 1. These peripheral organisations have participated in at least 2 FP7 projects each, but they only have access to the broader FP7 stable partnership network through *one* partner each. This might signal a de facto subordinate position of the peripheral organisations with respect to their better connected partners. 
 
 ![](https://github.com/spaghetti-open-data/fp7-funding-network-analysis/blob/master/Images/159Core.png)
 *The Death Star: the 160 organizations at the heart of FP7 funding*
