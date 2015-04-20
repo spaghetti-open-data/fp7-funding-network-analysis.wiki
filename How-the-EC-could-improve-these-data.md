@@ -2,6 +2,7 @@ This project used as source files the [FP7 projects extract](https://open-data.e
 
 1. store the data in non-proprietary format. Excel, really? JSON would be great, but even CSV is an improvement.
 2. include a field for each recipient's PIC code. Now organisations are identified by a text field, and there are many, MANY mistakes and inconsistencies in how text fields are filled. Fore the same entity, you will often have ten or more variants (Some Company, SomeCompany, Some Company Ltd, Some Company Ltd., SOME COMPANY, Some Comprany...). Failure to do so implies – like it did for us – long and tedious hours of reconciliation with OpenRefine to obtain data minimally meaningful. 
+2. include a field for the nature of the organisation: university, corporation, NGO, etc.
 3. include the amount of the EC contributions allocated to each partner in the consortium, not just the overall contribution to the project.
 
 All three moves are extremely simple and cheap – the EC does, after all, have access to the raw data – but they would improve dramatically the re-usability of the data.
