@@ -2,7 +2,7 @@ The network analysis – especially upon consideration of the stable partnership
 
 1. The outermost layer is made up by the "Isolated", i.e. organisations that have no stable partnership within the network's giant component. About 22,000 out of the 31,000 organisations that participated in FP7 (70%) are in this category. Most of these participated in only one project, dipping their foot in the water but deciding not to dive in after all.
 
-2. Next in, we find the about 1,700 "Intermediated" (5%). These organisations are part of the FP7 giant component, but they are connected to it via exactly one stable partner, which brokers their participation to the Fp7 scene. These organisations find themselves constrained in the sense of Burt. Many of them seem to be companies.
+2. Next in, we find the about 1,700 "Intermediated" (5%). These organisations are part of the FP7 giant component, but they are connected to it via exactly one stable partner, which brokers their participation to the FP7 scene. These organisations find themselves constrained in the sense of [Burt (2001)](https://scholar.google.be/scholar?hl=en&as_sdt=0,5&cluster=16989046485683050898). Many of them seem to be companies.
 
 3. Closer to the center, about 7,300 "Full participants" take part in the giant component, and have 2 or more stable partners (25%). This makes their participation in FP7 more resilient: should they lose one of the stable partnership, they can still connect to the action through the other one.
 
